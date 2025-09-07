@@ -1,0 +1,5 @@
+streamlit
+httpx
+google-cloud-logging
+plotly
+pyyaml

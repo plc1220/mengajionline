@@ -1,0 +1,31 @@
+# Environment
+.env
+*.env
+.env.*
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+venv/
+*.egg-info/
+
+# Local data and uploads
+/src/backend/uploads/*
+!/src/backend/uploads/.gitkeep
+chroma_db/
+my-rd-coe-demo-data-0f2a5a8dbc36.json
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+quizai/

@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+PyMuPDF
+SQLAlchemy
+psycopg2-binary
+llama-index-core
+llama-index-vector-stores-postgres
+llama-index-llms-vertex
+llama-index-embeddings-vertex
+llama-index-embeddings-google-genai
+llama-index-llms-google-genai
+llama-index-readers-file
+google-cloud-aiplatform
+
+pgvector
+
+
+# Testing
+pytest
+pytest-mock
+httpx
