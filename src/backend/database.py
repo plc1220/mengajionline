@@ -7,7 +7,7 @@ import logging
 from sqlalchemy import create_engine, Column, Integer, String, DateTime, Text
 from sqlalchemy.orm import sessionmaker, declarative_base
 from sqlalchemy.sql import func
-from backend.config import get_db_connection_string
+from config import get_db_connection_string
 
 log = logging.getLogger(__name__)
 

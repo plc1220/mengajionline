@@ -6,11 +6,26 @@ services:
       - "8000:8000"
     volumes:
       - ./src/backend:/app
+      - ./my-rd-coe-demo-data-0f2a5a8dbc36.json:/app/gcp_credentials.json
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /app/gcp_credentials.json
+    env_file:
+      - .env
+    networks:
+      - app-network
   ui:
     build: ./src/ui
     ports:
       - "8501:8501"
     volumes:
       - ./src/ui:/app
+    env_file:
+      - .env
     depends_on:
       - backend
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge

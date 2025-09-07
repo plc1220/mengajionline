@@ -84,7 +84,7 @@ def get_chat_prompt_template():
     return PromptTemplate(qa_prompt_tmpl_str)
 
 
-from backend.config import (
+from config import (
     get_vertex_config,
     get_model_config,
     get_db_config,
